@@ -7,7 +7,7 @@ Unless you already know how to use Balance, this guide is for you! If you are un
 There are some light requirements for using Balance. These requirements are in place to help save resources. Your server must meet all of the requirements below, or Balance will automatically leave your server.
 
 * **30+ human members** - Balance is a moderation bot, and if you have fewer than 30 people, why do you need a bot to moderate anything?
-* **Discord admin permissions** - Without administrative permissions, Balance wouldnt be able to protect you anyways.
+* **Discord admin permissions** - Without administrative permissions, Balance wouldn't be able to protect you anyways.
 > **⚠ Please read these requirements; Vortex may automatically leave your server if it does not meet them!**
 
 # 🔹 Bringing Balance to Your Server
@@ -22,4 +22,8 @@ The first step is to make sure that Balance is actually in your server! To add a
 
 # 🔹 Done!
 
-There is no setup required for Balance bot. The moment its in your server it will begin protecting!
+There is no setup required for Balance bot. The moment it's in your server it will begin protecting!
+
+# 🔹 Learn More
+
+More info on categories found here [HERE](https://github.com/qasmokes/balance/wiki)
