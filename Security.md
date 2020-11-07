@@ -1,6 +1,6 @@
 This is a guide for how to moderate a server using Balance.
 
-# 👷 Introduction
+# 💡 Introduction
 Balance has all the tools that you need to moderate effectively and efficiently. Containing a powerful dashboard, Balance can make moderating a server easy!
 ***
 # 🖥️ Dashboard
