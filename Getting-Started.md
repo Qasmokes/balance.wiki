@@ -1,6 +1,6 @@
 # 🔹 Welcome!
 
-Unless you already know how to use Balance, this guide is for you! If you are unable to find the support found within this document, please visit the Project Balance support server on Discord [HERE](https://github.com/qasmokes/balance/invite)  
+Unless you already know how to use Balance, this guide is for you! If you are unable to find the support found within this document, please visit the Project Balance support server on Discord [HERE](https://github.com/qasmokes/balance/invite).  
 
 # 🔹 Requirements
 
@@ -12,18 +12,18 @@ There are some light requirements for using Balance. These requirements are in p
 
 # 🔹 Bringing Balance to Your Server
 
-The first step is to make sure that Balance is actually in your server! To add a bot to your server, you must have the **Manage Server** permission on the server. If you do, you can click this link to add Balance to a server:
+The first step is to make sure that Balance is actually in your server! To add a bot to your server, you must have the **Manage Server** permission on the server. If you do, you can click the link below.
 
-> **⚠ Please read the requirements above this section; Vortex may automatically leave your server if it does not meet the requirements**
+> **⚠ Please read the requirements above this section; Vortex may automatically leave your server if it does not meet the requirements.**
 
 **https://discord.com/oauth2/authorize?client_id=737403828273414154&permissions=8&scope=bot**
 
-> **If your server isn't listed, make sure you are correctly logged in by visiting https://discord.com/login**
+> **If your server isn't listed, make sure you are correctly logged in by visiting https://discord.com/login.**
 
 # 🔹 Done!
 
-There is no setup required for Balance bot. The moment it's in your server it will begin protecting!
+There is no setup required for the Balance bot. The moment it's in your server it will begin protecting!
 
 # 🔹 Learn More
 
-More info on categories found here [HERE](https://github.com/qasmokes/balance/wiki)
+Info on more categories [HERE](https://github.com/qasmokes/balance/wiki).
