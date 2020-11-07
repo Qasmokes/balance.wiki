@@ -8,19 +8,15 @@ Balance has all the tools that you need to moderate effectively and efficiently.
 Utilize the **Dashboard** to watch over changes made to the server. 
 
 ***
-The dashboard grants the moderator, the power to view; **server data**, **server logs**, **member data** and **bot data**
+The dashboard grants the moderator, the power to view; **server data**, **server logs**, **member data** and **bot data**.
 
-> **👍 Open the dashboard with the command "-DATA"**
+> **👍 Open the dashboard with the command "-DATA"**.
 
-> **⚠ Staff will need the ADMINISTRATIVE permission to access the dashboard**
+> **⚠ Staff will need the ADMINISTRATIVE permission to access the dashboard**.
 
 # 👁️‍🗨️ Checkpoint
 
-All joiners will be met with the **Checkpoint**
+All joiners will be met with the **Checkpoint**.
 
 ***
-The **Checkpoint** creates a border between joiners and the server. Joiners must DM a CAPTCHA to the bot to be verified
-
-> **👍 Open the dashboard with the command "-DATA"**
-
-> **⚠ Staff will need the ADMINISTRATIVE permission to access the dashboard**
+The **Checkpoint** creates a border between joiners and the server. Joiners must DM a CAPTCHA to the bot to be verified.
