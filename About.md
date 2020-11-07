@@ -1,12 +1,14 @@
 # ℹ Purpose
 
-Balance is a bot designed to keep servers safe while providing logging to keep everything organized. Its powerful logging keeps track of every action committed possible. Its auto-moderation capabilities also allow it to filter out certain types of behavior without need for human intervention, lightening the load on the staff team. Balance is designed to be easy to use and provide a safe environment.
+Balance is a bot designed to keep servers safe while providing logging to keep everything organized. Its powerful logging keeps track of every action committed possible. Its auto-moderation capabilities also allow it to filter out certain types of behaviour without the need for human intervention, lightening the load on the staff team. Balance is designed to be easy to use and provide a safe environment.
 
 # ℹ Features
 
     🔹Auto-moderation
-        ▪️Antiraiding security
-        ▪️CAPTCHA puzzles
+        ▪️Antiraid
+        ▪️Antispam
+    🔹Balance CAPTCHA
+        ▪️Regenerates every session
     🔹Extensive logging
         ▪️Servers
         ▪️Channels
