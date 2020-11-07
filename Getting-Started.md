@@ -11,8 +11,9 @@ There are some light requirements for using Balance. These requirements are in p
 ***
 # 🔹 Bringing Balance to Your Server
 
-The first step is to make sure that Balance is actually in your server! To add a bot to your server, you must have the **Manage Server** permission on the server. If you do, you can click the link below.
-**https://discord.com/oauth2/authorize?client_id=737403828273414154&permissions=8&scope=bot**
+The first step is to make sure that Balance is actually in your server!
+* To add a bot to your server, you must have the **Manage Server** permission on the server. If you do, you can click the link below.
+* **https://discord.com/oauth2/authorize?client_id=737403828273414154&permissions=8&scope=bot**
 > **⚠ Please read the requirements above this section; Balance may automatically leave your server if it does not meet the requirements.**
 
 > **⚠ If your server isn't listed, make sure you are correctly logged in by visiting https://discord.com/login.**
