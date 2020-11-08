@@ -5,4 +5,4 @@ Welcome to the balance wiki!
 # 💡 [Security](https://github.com/qasmokes/balance/wiki/security)   
 # 🚩 [Strikes](https://github.com/qasmokes/balance/wiki/strikes)  
 # 🔸 [Premium](https://github.com/qasmokes/balance/wiki/premium)  
-# 🌐 [Support Server](https://github.com/qasmokes/balance/invite)
+# 🌐 [Support Server](https://github.com/qasmokes/balance/wiki/invite)
