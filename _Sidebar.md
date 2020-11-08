@@ -3,5 +3,4 @@
 # 💡 [Security](https://github.com/qasmokes/balance/wiki/security)  
 # 🚩 [Strikes](https://github.com/qasmokes/balance/wiki/strikes)  
 # 🔸 [Premium](https://github.com/qasmokes/balance/wiki/premium)  
-# 🔌 [Troubleshooting](https://github.com/qasmokes/balance/wiki/troubleshooting)  
 # 🌐 [Support Server](https://github.com/qasmokes/balance/invite)
