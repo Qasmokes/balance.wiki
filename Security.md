@@ -14,6 +14,6 @@ Utilize the **Dashboard** to watch over changes made to the server.
 # 👁️‍🗨️ Checkpoint
 
 All joiners will be met with the **Checkpoint**.
-* The **Checkpoint** creates a border between joiners and the server. Joiners must DM a CAPTCHA to the bot to be verified.
-* Verified users can join any Balance protected server for the rest of the current sessions time.
+* The **Checkpoint** creates a border between joiners and the server. Joiners must solve a CAPTCHA to be verified.
+* After verification, users can type in the Balance protected server for the rest of their stay.
 * Logs from **Checkpoint** can be found within the **Dashboard**
